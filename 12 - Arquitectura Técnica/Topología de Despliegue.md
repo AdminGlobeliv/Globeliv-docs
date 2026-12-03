@@ -115,7 +115,7 @@ Detalle: [[Sprint 1 — Deploy Vercel]].
 | Servicio | Tipo | Build |
 |---|---|---|
 | `globeliv-api` | Docker (Dockerfile multi-stage) | desde `Globeliv/Dockerfile` |
-| `globeliv-workers` (futuro) | Docker | desde otro Dockerfile o mismo con `CMD` distinto |
+| `globeliv-workers` | Docker | desde `Globeliv/Dockerfile.workers` |
 | `globeliv-postgres` | Plugin managed | Postgres 17 |
 | `globeliv-redis` | Plugin managed | Redis latest |
 
@@ -226,18 +226,21 @@ vercel env pull .env.local --environment=production
 
 ---
 
-## 💸 Costos a escala (estimación inicial)
+## 💸 Costos
 
-| Servicio | Plan actual | Costo aprox | Escala donde duele |
-|---|---|---|---|
-| Vercel | Hobby (gratis) | $0/mes | >100GB bandwidth o build minutes |
-| Railway | Hobby ~$5/mes mínimo | $10-30/mes | >8 GB RAM o concurrent connections |
-| Postgres (Railway) | Managed | incluido en plan | filas grandes (>50GB) |
-| Redis (Railway) | Managed | incluido | high throughput |
-| Agora | Free tier ~10k min/mes | $0 inicial | ~10k min concurrentes |
-| Cloudflare R2 | Free 10 GB | $0 inicial | sube cuando avatares migran |
+El desglose completo — fijos mensuales, costo por minuto de Agora, por GB en R2, por transacción de Stripe y por retiro — vive en su propia nota: **[[Costos de Operación y Flujo de Dinero]]**.
 
-> Plan post-MVP: migrar Postgres a **Neon Pro** (PITR backups + branching) y Redis a **Upstash** (pay-per-request). Listado en deuda diferida de [[ROADMAP]].
+Lo que hay que tener presente desde el despliegue:
+
+| Servicio | Cómo cobra | Dónde duele |
+|---|---|---|
+| Railway | Por uso: ~$10/GB-mes de RAM, ~$20/vCPU-mes, $0,05/GB de egress | El egress crece con Socket.io y el chat, no con el video |
+| Vercel | Pro $20/mes por asiento | **Hobby no admite uso comercial** — al facturar propinas hay que migrar |
+| Agora | $3,99 / 1.000 minutos-participante (HD ≤720p) | Escala con **viewers**, no con streams: 10.000 min gratis se agotan en 8 streams de 1 h con 20 viewers |
+| Cloudflare R2 | $0,015/GB-mes, egress gratis | Marginal con retención de 7 días |
+| Stripe | 2,9 % + $0,30 por cobro | Propinas por debajo de **$1,75** dejan margen cero |
+
+> Plan post-MVP: evaluar Postgres en **Neon** (PITR + branching) y Redis en **Upstash** (pay-per-request).
 
 ---
 

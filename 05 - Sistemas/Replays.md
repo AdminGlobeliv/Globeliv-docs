@@ -1,8 +1,10 @@
 # Replays
 
-## Idea
+> ⚠️ **Decisión del 16 de septiembre de 2026: GlobeLiv NO graba transmisiones. De ningún tipo.** Ni automáticamente, ni a elección del streamer, ni ante reportes. Motivos: costo variable de Agora Cloud Recording + R2, y custodia de datos personales de terceros (caras, voces y ubicaciones de quien pasa por la calle). La idea original de abajo queda como historia; la implementación del replay opcional (Sprint 6 y 16) debe retirarse del producto. La moderación sigue funcionando como está ([[Moderación Automática]]): reportes, cortes automáticos y NSFW.js sobre miniaturas, sin grabación.
 
-**Todo stream se graba automáticamente** y queda disponible como replay después de que termina.
+## Idea original (descartada)
+
+~~**Todo stream se graba automáticamente** y queda disponible como replay después de que termina.~~
 
 ## Por qué
 
@@ -13,7 +15,7 @@
 
 ## Retención
 
-Los replays se guardan por **7 días por defecto** (configurable). Después, se eliminan automáticamente para no acumular costos de almacenamiento.
+~~Los replays se guardan por **7 días por defecto** (configurable).~~ Sin replays no hay retención de replays. Los plazos de conservación que sí hay que definir (chat, notificaciones, tokens) los fija el abogado.
 
 ## Contenido programado
 

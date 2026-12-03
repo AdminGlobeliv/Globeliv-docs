@@ -6,6 +6,8 @@ tema: visión-general
 # Visión General del Sistema
 
 > El diagrama maestro de GlobeLiv. **Léelo primero.** Todo lo demás en esta sección profundiza una pieza de aquí.
+>
+> 📅 Para el estado al día de hoy — qué está activo, qué sigue en mock y qué falta — ver [[Estado de la Arquitectura — 16 sep 2026]], que incluye el mapa actualizado con apps nativas, Socket.io, grabaciones y pagos.
 
 ---
 
@@ -71,11 +73,17 @@ flowchart TB
 
 ### 3. Servicios externos
 
-- **Agora** → RTC (el video NUNCA pasa por nuestros servers)
-- **Cloudflare R2** → archivos (cuando se active billing)
-- **Stripe Connect** → pagos (Sprint 4)
-- **Firebase FCM** → push notifications (Sprint 6)
-- **Google OAuth** → sign-in con Google (ya activo)
+- **Agora** → RTC (el video NUNCA pasa por nuestros servers) + **Cloud Recording** para replays
+- **Cloudflare R2** → destino de las grabaciones (`vendor 11`, S3-compatible), egress gratis
+- **Stripe** → cobro al viewer (propinas y misiones). **Connect** quedó fuera del camino para Perú
+- **Payoneer** → pago al streamer: hoy solo la conexión OAuth, a la espera de la definición legal
+- **Firebase FCM** → push notifications
+- **Resend** → correo transaccional (Libro de Reclamaciones, acuses, DMCA)
+- **Telegram** → alertas al administrador
+- **Anthropic API** → tareas LLM
+- **Google OAuth** → sign-in con Google
+
+> 💸 Cada uno de estos servicios tiene un costo y una unidad de cobro distinta: [[Costos de Operación y Flujo de Dinero]].
 
 ---
 

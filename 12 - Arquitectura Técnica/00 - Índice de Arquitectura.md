@@ -2,7 +2,7 @@
 tipo: índice
 proyecto: GlobeLiv
 sección: arquitectura
-actualizado: 2026-05-28
+actualizado: 2026-09-16
 ---
 
 # 🏗 GlobeLiv — Arquitectura Técnica
@@ -56,6 +56,7 @@ Léelo en este orden:
 3. **[[Topología de Despliegue]]** — dónde corre cada cosa en producción.
 4. **[[Flujo End-to-End — Auth]]** — el primer flujo completo que vas a tocar.
 5. **[[Flujo End-to-End — Streaming]]** — el core del producto.
+6. **[[Estado de la Arquitectura — 16 sep 2026]]** — dónde está todo hoy, antes de tocar nada.
 
 Después, lee según necesidad:
 - ¿Trabajando en `apps/web`? → [[Flujo Frontend (Next.js)]]
@@ -86,6 +87,11 @@ Después, lee según necesidad:
 - [[Seguridad y Auth]] — JWT, bcrypt, CORS, cookies cross-domain, OAuth
 - [[Topología de Despliegue]] — Vercel + Railway + DNS + Postgres + Redis
 - [[Decisiones de Arquitectura (ADRs)]] — las "no se discuten"
+
+### Estado y costos
+- [[Estado de la Arquitectura — 16 sep 2026]] — **foto del sistema hoy**: qué está activo, qué sigue en mock, qué falta cerrar
+- [[Costos de Operación y Flujo de Dinero]] — qué cuesta operar cada pieza y por dónde pasa el dinero
+- [[Presupuesto de Operación]] — presupuesto mensual por escenario (nota de negocio)
 
 ---
 

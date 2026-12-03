@@ -12,19 +12,24 @@ Cómo gana dinero GlobeLiv y cómo se reparte con los streamers.
 
 ## Comisiones de la plataforma
 
-| Tipo | % GlobeLiv | % Streamer |
-|---|---|---|
-| Propinas | **10%** | 90% |
-| Pay-per-view | **20%** | 80% |
-| Misiones | **15%** | 85% |
+| Tipo | % GlobeLiv | % Streamer | Variable |
+|---|---|---|---|
+| Propinas | **10%** | 90% | `STRIPE_PLATFORM_FEE_BPS=1000` |
+| Misiones | **20%** | 80% | `PLATFORM_FEE_MISSIONS_BPS=2000` |
+| Pay-per-view | **20%** | 80% | (aún no implementado) |
 
-Las comisiones están **configurables a nivel global** (sin redeploy). Estos son los valores de arranque.
+Las comisiones están **configurables a nivel global** (sin redeploy).
+
+> ⚠️ **El porcentaje retenido no es la ganancia.** De ese 10 % sale la comisión entera de Stripe, y además la mitad de esa comisión se le descuenta al streamer. El margen real por propina es `0,0855 × monto − $0,15`: una propina de $1 deja **$0,00** y el equilibrio está en **$1,75**. Las tablas completas están en [[Costos de Operación y Flujo de Dinero]].
 
 ## Mínimos
 
-- **Propina mínima:** $0.50
-- **Retiro mínimo:** $5.00
-- **Duración mínima para validar una misión:** 5 minutos transmitiendo
+*(Valores vigentes en `develop` al 16 de septiembre de 2026.)*
+
+- **Propina mínima:** **$1.00** (`STRIPE_MIN_TIP_CENTS=100`), y solo **a partir de los 3 minutos** de transmisión
+- **Recompensa mínima de misión:** **$1.00** (`MISSION_MIN_REWARD_CENTS=100`)
+- **Retiro mínimo:** **$50.00** (`PAYOUT_MIN_CENTS=5000`), procesado manualmente por el admin
+- **Duración mínima para validar una misión:** **10 minutos acumulados** transmitiendo; si no se cumple en 24 h, la reserva de tarjeta se libera
 
 ## Qué se activa cuándo
 
@@ -48,6 +53,8 @@ Ver [[Plan Post-MVP]]: suscripciones, MercadoPago para Perú, NFTs / coleccionab
 ---
 
 ### Relacionado
+- [[Presupuesto de Operación]] — cuánto cuesta mantener la plataforma al mes
+- [[Costos de Operación y Flujo de Dinero]] — el margen real después de comisiones
 - [[Sistema de Propinas]]
 - [[Pay-per-view]]
 - [[Sistema de Misiones]]

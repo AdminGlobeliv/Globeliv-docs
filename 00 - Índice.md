@@ -61,11 +61,12 @@ Después, mira [[Reglas de UX que no se negocian]] y la sección **Pantallas**.
 - [[Moderación Automática]]
 - [[Webcams de Respaldo]]
 - [[Notificaciones Push]]
-- [[Replays]]
+- [[Replays]] (descartado 16 sep)
 - [[Eventos Programados]]
 - [[Feed Personalizado]]
 - [[Sistema de Seguir]]
 - [[Sistema de Ratings]]
+- [[Verificación de Identidad]]
 
 ### Monetización
 - [[Sistema de Propinas]]
@@ -98,6 +99,7 @@ Después, mira [[Reglas de UX que no se negocian]] y la sección **Pantallas**.
 ## 💼 Negocio y Lanzamiento
 
 - [[Modelo Económico]] — comisiones, mínimos, fuentes de ingreso.
+- [[Presupuesto de Operación]] — cuánto cuesta mantener la plataforma al mes, por escenario (piloto, tracción, crecimiento).
 - [[Métricas del MVP]] — KPIs y la estrella del norte.
 - [[Estrategia de Lanzamiento]] — cómo resolver el cold start.
 - [[Soporte al Usuario]] — qué hacer cuando la moderación automática no alcanza.
@@ -121,7 +123,15 @@ Bitácora cronológica de **qué se ha construido** sprint a sprint, con fechas,
 	- [[Sprint 5 - Misiones (2-3 jun)]] — marketplace geolocalizado (diferenciador #1) ✅
 	- [[Sprint 6 - Retención y Pasaporte (3-5 jun)]] — push, pasaporte, onboarding, feed, eventos, webcams, replays ✅
 	- [[Sprint 7 - Moderación (8 jun)]] — reportes, escalamiento, filtro de chat, bloqueo, panel admin ✅ · M5 NSFW (gratis) + M6 alertas Telegram construidos mock-first (se activan con flag/bot)
-	- [[Sprint 8 - Pulido, i18n y Previews del Feed (10-15 jun)]] — fricción de Misiones/Go Live, i18n ES/EN, previews del feed sin blur 🔧
+	- [[Sprint 8 - Pulido, i18n y Previews del Feed (10-15 jun)]] — fricción de Misiones/Go Live, i18n ES/EN, previews del feed sin blur ✅
+	- [[Sprint 9 - Player Inmersivo, Ratings y Moderación B (16-19 jun)]] — player inmersivo TikTok + arranque instantáneo, Ratings (core), Moderación Parte B (NSFW+Telegram), realtime del feed ✅
+	- [[Sprint 10 - Flujo Invitado, Chat Inmersivo y Filtro (22-26 jun)]] — explorar sin registro (gate diferido), chat colapsable/efímero, filtro de groserías, fixes UID ✅
+	- [[Sprint 11 - Escala a 1M y Rebrand (29 jun - 3 jul)]] — plan de escala P0/P1, viewer count O(1), endurecimiento MVP Agora, nuevo logo+eslogan ✅
+	- [[Sprint 12 - App Móvil Nativa iOS + Android (arranque 8 jul)]] — apps nativas Swift+Kotlin, contrato Zod→nativo, guest-first · iOS ✅ con Agora · Android ⚠️ sin streaming
+	- [[Sprint 13 - Monetización Real, Estabilidad del Directo y Landing (31 jul - 19 ago)]] — Stripe test, escrow de misiones 80/20, encoder adaptativo contra el calor, fixes de Go Live, webcams del mundo, landing ✅
+	- [[Sprint 14 - Cumplimiento Legal y Pagos a Streamers (24-31 ago)]] — edad 18+, apelaciones, Libro de Reclamaciones, disputas Stripe, export y borrado real ✅ · conexión Payoneer ⏸️ (bloqueada por terceros)
+	- [[Sprint 15 - Pagos MVP en vivo y la saga del formulario de Stripe (31 ago - 8 sep)]] — cobro real con tarjeta end-to-end, retención en plataforma, pago manual por Payoneer, reparto de la comisión de Stripe, rate-limit en tRPC ✅ · producción pendiente ⏸️
+	- [[Sprint 16 - Cumplimiento Verificable, Privacidad y Flujo de Fondos (9-15 sep)]] — ganancia neta y propinas a 3 min, Windy embebido, cifrado de datos bancarios, CSV Payoneer, señales AML, consentimiento de ubicación ~100 m, REC + purga, derechos de autor + agente DMCA, bloqueos, reserva con captura manual en misiones, R2 para replays ✅ · flujo de fondos en consulta legal ⏸️ · R2 sin prueba completa ⚠️
 
 ## 🏗 Arquitectura Técnica
 
@@ -134,6 +144,8 @@ Referencia atemporal de **cómo funciona el sistema hoy**. Diagramas Mermaid, fl
 	- [[Flujo End-to-End — Auth]] · [[Flujo End-to-End — Streaming]]
 	- [[Modelo de Datos]] · [[Seguridad y Auth]]
 	- [[Decisiones de Arquitectura (ADRs)]]
+	- [[Estado de la Arquitectura — 16 sep 2026]] — **foto del sistema hoy**: qué está activo, qué sigue en mock, qué falta
+	- [[Costos de Operación y Flujo de Dinero]] — tarifas de cada servicio y por dónde pasa el dinero
 
 ---
 

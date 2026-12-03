@@ -11,8 +11,8 @@ El usuario debe **ver contenido en menos de 5 segundos** desde que abre la app. 
 ## 3. Máximo 2 notificaciones push por día
 Respetar zona horaria (**8 AM - 10 PM local**). Si el usuario ignora 3 seguidas, **reducir frecuencia automáticamente**. Ver [[Notificaciones Push]].
 
-## 4. Las propinas siempre disponibles
-**Sin excepción.** El streamer no las puede desactivar. Ver [[Sistema de Propinas]].
+## 4. Las propinas, activas a los 3 minutos
+Se habilitan **a los 3 minutos de transmisión** (antes, el botón está desactivado). A partir de ahí están **siempre disponibles** y el streamer **no las puede desactivar** ni cambiar el umbral. Ver [[Sistema de Propinas]].
 
 ## 5. Pay-per-view bloqueado hasta calificar
 Solo streamers con **rating ≥ 4.5 y 20+ streams** pueden cobrar acceso. Hasta entonces, solo propinas.

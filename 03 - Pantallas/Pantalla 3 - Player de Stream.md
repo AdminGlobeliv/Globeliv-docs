@@ -32,7 +32,7 @@
 
 ## Notas clave
 
-- Las **propinas siempre están disponibles** (no las puede desactivar el streamer). Ver [[Reglas de UX que no se negocian]].
+- Las **propinas se habilitan a los 3 minutos** de transmisión; el botón está desactivado hasta entonces. A partir de ahí están siempre disponibles y el streamer no las puede desactivar. Ver [[Reglas de UX que no se negocian]].
 - El reporte abre un menú con razones predefinidas que alimenta [[Moderación Automática]].
 
 ---

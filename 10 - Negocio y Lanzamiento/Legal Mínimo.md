@@ -57,7 +57,8 @@ Lo que **debe estar listo antes del lanzamiento público** para no tener problem
 ## Compliance de pagos
 
 - Los proveedores de pago exigen **KYC** del streamer antes de transferir dinero.
-- GlobeLiv **no almacena** datos de tarjeta — se delega al proveedor (PCI-DSS).
+- GlobeLiv **no almacena** datos de **tarjeta** del viewer — se delega en Stripe (PCI-DSS).
+- ⚠️ **Cambio (Sprint 15):** GlobeLiv **sí almacena datos bancarios del streamer** (banco, CCI/IBAN, documento) para el pago manual a quienes no usan Payoneer. Es dato de cobro sensible: la Política de Privacidad debe declararlo, con base legal, plazo de conservación y medidas de seguridad. Ver [[Wallet y Retiros]].
 - Los webhooks de pagos se **verifican con firma** para evitar fraude.
 
 ## Quién firma qué

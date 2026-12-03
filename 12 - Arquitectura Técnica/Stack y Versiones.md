@@ -51,6 +51,11 @@ tema: stack
 | `cookie-parser` | ^1.4.7 | Parse cookies |
 | `arctic` | ^3.7.0 | OAuth Google (PKCE) |
 | `agora-token` | ^2.0.5 | Firma tokens Agora |
+| `stripe` | 22.2.0 | Cobros, reparto y webhook |
+| `socket.io` + `@socket.io/redis-adapter` | ^4.8.1 / ^8.3.0 | Tiempo real (chat, viewers, presencia) escalable a varias instancias |
+| `bullmq` | ^5.34.5 | Encola jobs hacia workers |
+| `nsfwjs` + `@tensorflow/tfjs` | ^4.3.0 / ^4.22.0 | Moderación automática de imagen (sin costo externo) |
+| `jpeg-js` | ^0.4.4 | Decodifica frames para NSFW |
 
 ## 🧰 Workers — `apps/workers`
 
@@ -85,15 +90,31 @@ tema: stack
 
 ## 🌐 Servicios externos
 
-| Servicio | Para qué | Sprint donde entra |
+| Servicio | Para qué | Estado al 16 sep 2026 |
 |---|---|---|
-| Vercel | Hosting `apps/web` | Sprint 0 |
-| Railway | Hosting `apps/api` + workers + DBs | Sprint 1 |
-| Google OAuth | Sign-in con Google | Sprint 1 |
-| Agora | RTC video bidireccional | Sprint 2 |
-| Stripe Connect | Pagos 90/10 + payouts | Sprint 4 |
-| Cloudflare R2 | Archivos (avatares, thumbnails) | TBD |
-| Firebase FCM | Push notifications | Sprint 6 |
+| Vercel | Hosting `apps/web` | Activo (revisar plan: Hobby no admite uso comercial) |
+| Railway | Hosting `apps/api` + workers + Postgres + Redis | Activo |
+| Google OAuth | Sign-in con Google | Activo |
+| Agora RTC | Video en vivo (techo 720p) | Activo |
+| Agora Cloud Recording | Replays | Implementado; activación por confirmar |
+| Cloudflare R2 | Almacenamiento de replays (`vendor 11`) | Configurado el 15 sep; sin prueba completa |
+| Stripe | Cobro al viewer (propinas y misiones) | Claves live en `develop` |
+| Stripe Connect | Reparto en origen | Descartado para Perú — decisión abierta |
+| Payoneer | Pago al streamer | Solo OAuth; espera respuesta legal |
+| Firebase FCM | Push notifications | Implementado; requiere service account en prod |
+| Resend | Correo transaccional | Implementado; requiere dominio verificado |
+| Telegram | Alertas al admin | Implementado; requiere bot + chat id |
+| Anthropic API | Tareas LLM | Configurable |
+
+> Tarifas y unidad de cobro de cada uno: [[Costos de Operación y Flujo de Dinero]].
+
+## 📱 Apps nativas
+
+| App | Stack | Estado |
+|---|---|---|
+| `apps/mobile-ios` | Swift + SwiftUI, Agora, tRPC sobre `packages/mobile-contract` | Funcional según bitácora (36 archivos Swift) |
+| `apps/mobile-android` | Kotlin + Jetpack Compose, tRPC sobre el mismo contrato | Pantallas y auth listas; **emisión en vivo sin cerrar** (27 archivos Kotlin) |
+| `packages/mobile-contract` | Generador del contrato compartido con el backend | Activo |
 
 ---
 

@@ -28,6 +28,17 @@ En su [[Pantalla 6 - Perfil|perfil]] también ve un resumen verde con _"Ganancia
 
 Si no cumple alguno, el dinero sigue acumulándose pero **no se puede sacar**.
 
+## Datos de cobro del streamer (pago manual)
+
+Como los streamers **no abren cuenta Payoneer**, el pago se hace a su **cuenta bancaria** y el admin lo ejecuta a mano. El formulario de retiro pide los datos **según el país**:
+
+- **Perú:** titular, documento (DNI/CE/Pasaporte), banco, tipo de cuenta, moneda (PEN/USD) y **CCI** (20 dígitos). No se pide número de cuenta ni identificación fiscal (RUC): el CCI basta para la transferencia y la plantilla de pago por lote de Payoneer solo usa titular + cuenta (decisión del 28 sep 2026).
+- **Otro país** (los que Payoneer abarque): país, titular, banco, **SWIFT/BIC** e **IBAN** o número de cuenta. Se añaden formatos por país a medida que aparecen streamers de ellos.
+
+Estos datos se guardan cifrables en `users.payout_details` (jsonb) y solo los ven el propio streamer y los admins. El admin ve un resumen legible al ejecutar el pago.
+
+> ⚠️ **Privacidad:** con esto la app **SÍ almacena datos de cobro** del streamer (banco, CCI/IBAN, documento). Antes se delegaba en Payoneer para no guardarlos. La **Política de Privacidad debe actualizarse** para reflejarlo (tarea legal). Ver [[Legal Mínimo]].
+
 ## Tiempos
 
 - La transferencia llega a la cuenta del streamer en función del proveedor (generalmente 2-7 días hábiles).

@@ -17,7 +17,7 @@
      - **ACCESO $1**
      - **ACCESO $3**
      - **ACCESO $5**
-   - Banner informativo verde: _"💰 Propinas siempre activas — los viewers pueden enviarte propinas en cualquier momento"_.
+   - Banner informativo verde: _"💰 Propinas activas a los 3 minutos — a partir de ahí los viewers pueden enviarte propinas cuando quieran"_.
 
 3. **Botón grande de acción**
    - _"🔴 INICIAR TRANSMISIÓN"_.

@@ -5,7 +5,9 @@ tema: datos
 
 # Modelo de Datos
 
-> Schema vivo (Postgres 17 + Drizzle 0.38). Sprint 0-2 tiene **2 tablas**: `users` + `streams`. El resto entra cuando su sprint las pida.
+> Schema vivo (Postgres 17 + Drizzle). Al **16 de septiembre de 2026** hay **25 tablas** y **36 migraciones** aplicadas. El ER de abajo muestra el núcleo (`users` + `streams`); el inventario completo está más abajo.
+>
+> Estado general del sistema: [[Estado de la Arquitectura — 16 sep 2026]].
 
 ---
 
@@ -153,23 +155,43 @@ Vienen del `CLAUDE.md §8` y se enforcean en cada schema nuevo:
 | `0001_flat_zarda.sql` | 2026-05-26 | Agrega `users.location` + unique index `username` |
 | `0002_amazing_whistler.sql` | 2026-05-26 | `password_hash` nullable + `google_id` + index |
 | `0003_productive_ken_ellis.sql` | 2026-05-27 | Tabla `streams` + 4 indexes |
+| … | … | … |
+| `0029_add_payout_details.sql` | 2026-09 | Datos bancarios del retiro (cifrados en reposo) |
+| `0030_add_location_consent.sql` | 2026-09 | Consentimiento de ubicación |
+| `0031_add_stream_record_replay.sql` | 2026-09 | Grabación opcional y replay |
+| `0032_add_copyright_notices.sql` | 2026-09 | Notificaciones de derechos de autor |
+| `0033_add_blocks_and_report_targets.sql` | 2026-09 | Bloqueos y objetivos de reporte |
+| `0034_manual_capture_and_mission_progress.sql` | 2026-09-12 | Reserva con captura manual + progreso de misión |
+| `0035_add_payout_admin_note.sql` | 2026-09 | Nota del admin en el retiro |
+
+**Total al 16 sep 2026: 36 migraciones** (`0000` … `0035`).
 
 ---
 
-## 🛣 Tablas que llegan en sprints futuros
+## 🗃 Inventario de tablas (16 sep 2026)
 
-> Listadas para visibilidad — **no** existen aún. Detalle por sprint:
+25 tablas en `packages/database/src/schema/`. Agrupadas por dominio:
 
-| Sprint | Tablas | Cuándo |
-|---|---|---|
-| 3 | `chat_messages`, `follows`, `reactions` | Interacción social |
-| 4 | `tips`, `wallets`, `payouts`, `paid_accesses` | Stripe Connect + propinas |
-| 5 | `requests` (misiones), `escrow`, `request_responses` | Marketplace bidireccional |
-| 6 | `passport_visits`, `passport_badges`, `notifications`, `scheduled_events` | Pasaporte + FCM |
-| 7 | `reports`, `moderation_actions`, `nsfw_detections` | Moderación |
-| 8 | (sin tablas nuevas — bug fixes + perf) | — |
+| Dominio | Tablas |
+|---|---|
+| **Identidad** | `users`, `waitlist` |
+| **Streaming** | `streams`, `world_webcams` |
+| **Social** | `follows`, `chat_messages`, `ratings`, `passport_stamps`, `scheduled_events`, `blocks` |
+| **Misiones** | `requests`, `request_escrows`, `mission_attempts` |
+| **Dinero** | `tips`, `transactions`, `payouts`, `payment_disputes` |
+| **Moderación** | `reports`, `moderation_actions`, `appeals` |
+| **Cumplimiento** | `complaints` (Libro de Reclamaciones), `copyright_notices` |
+| **Notificaciones** | `notifications`, `notification_preferences`, `device_tokens` |
 
-> Cuando una tabla aparece, **se documenta acá**, en su nota de Sprint en [[00 - Índice de Progreso]], y se actualiza el ER de la cabeza de esta nota.
+**Enums** (`enums.ts`): `user_role`, `user_status`, `stream_status`, `monetization_level`, `tip_status`, `transaction_type`, `request_status`, `request_escrow_status`, `device_platform`, `notification_type`, `notification_priority`, `scheduled_event_status`, `world_webcam_provider`, `world_webcam_status`, `report_reason`, `moderation_action_type`, `moderation_source`, `appeal_status`, `complaint_type`, `complaint_status`, `payout_status`, `payout_method`.
+
+### Las tres tablas del dinero
+
+- **`tips`** — `amount`, `platformFee`, `streamerAmount`, `stripeFee`, `platformHeld`, `stripePaymentIntentId`. El reparto se recalcula en el webhook con la comisión real de Stripe. Regla escrita en el schema: *no custodiamos fondos*.
+- **`transactions`** — libro contable: tipo, monto y referencia al stream, tip o request que lo originó.
+- **`payouts`** — solicitud de retiro: método, destino cifrado, estado, admin que lo procesó, referencia externa y `ledgerTransactionId`.
+
+Qué cuesta mover ese dinero: [[Costos de Operación y Flujo de Dinero]].
 
 ---
 

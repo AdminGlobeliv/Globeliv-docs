@@ -15,7 +15,7 @@
 
 ## Reglas importantes
 
-- Las propinas **siempre están activas**, sin excepción. El streamer no las puede desactivar. Ver [[Reglas de UX que no se negocian]].
+- Las propinas se habilitan **a los 3 minutos de transmisión** y a partir de ahí están siempre activas. El streamer no las puede desactivar. Ver [[Reglas de UX que no se negocian]].
 - La comisión es **configurable a nivel de plataforma** pero por defecto es 10%.
 - El streamer debe haber completado **KYC** previamente para poder recibir el dinero.
 

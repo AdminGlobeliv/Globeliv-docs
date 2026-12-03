@@ -42,6 +42,12 @@ El perfil es el escaparate del streamer. Su [[Pasaporte del Explorador]] y sus s
 
 ---
 
+## Contador de transmisiones
+
+El número de **Streams** del perfil cuenta solo las transmisiones que duraron **10 minutos o más** (`ended_at - started_at >= 10 min`). Las pruebas o cortes de menos de 10 min NO suman; una transmisión en vivo tampoco cuenta hasta que termina. Implementado en `users.streamStats` (Sprint 15).
+
+---
+
 ### Relacionado
 - [[Pasaporte del Explorador]]
 - [[Sistema de Propinas]]
