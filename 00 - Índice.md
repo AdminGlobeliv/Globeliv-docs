@@ -132,6 +132,13 @@ Bitácora cronológica de **qué se ha construido** sprint a sprint, con fechas,
 	- [[Sprint 14 - Cumplimiento Legal y Pagos a Streamers (24-31 ago)]] — edad 18+, apelaciones, Libro de Reclamaciones, disputas Stripe, export y borrado real ✅ · conexión Payoneer ⏸️ (bloqueada por terceros)
 	- [[Sprint 15 - Pagos MVP en vivo y la saga del formulario de Stripe (31 ago - 8 sep)]] — cobro real con tarjeta end-to-end, retención en plataforma, pago manual por Payoneer, reparto de la comisión de Stripe, rate-limit en tRPC ✅ · producción pendiente ⏸️
 	- [[Sprint 16 - Cumplimiento Verificable, Privacidad y Flujo de Fondos (9-15 sep)]] — ganancia neta y propinas a 3 min, Windy embebido, cifrado de datos bancarios, CSV Payoneer, señales AML, consentimiento de ubicación ~100 m, REC + purga, derechos de autor + agente DMCA, bloqueos, reserva con captura manual en misiones, R2 para replays ✅ · flujo de fondos en consulta legal ⏸️ · R2 sin prueba completa ⚠️
+	- [[Sprint 17 - Verificación, Producto 28 sep y Connect por país (16 sep - 16 oct)]] — verificación de identidad, antifraude, doc de producto del 28 sep (métricas, propinas diferidas, PPV), Connect por país · ✅ En develop · modelo superado por la v3.1
+	- [[Sprint 18 - Spec v3.1 Lanzamiento Cusco (17-25 oct)]] — cambio de modelo: GlobeLiv vende y paga tarifa mensual por tramos; QA; incidente de Railway · ✅ En develop
+	- [[Sprint 19 - Artículos digitales, Pide una ciudad y v3.3 (26 oct - 1 nov)]] — Artículos US$4/7/1 con bloqueo de EE. UU., Misiones y Agenda fuera, Pide una ciudad, desistimiento UE; lanzamiento solo web · ✅ En develop
+	- [[Sprint 20 - Traspaso de cuentas y aviso NSFW (2-9 nov)]] — repo, Railway y Vercel a nombre de GlobeLiv; plan del pase; aviso NSFW falso corregido · ✅ Cerrado
+	- [[Sprint 21 - Inicio de Cusco, mapa propio y cambios finales (10-19 nov)]] — inicio propio de Cusco, mapa Protomaps sin terceros, ZeptoMail, ubicación a ~500 m, spec final del 16 nov · ✅ En develop · producto congelado hasta la ANPD
+	- [[Sprint 22 - Marco Legal, ANPD y pase a producción (20-29 nov)]] — Marco Legal 2.0, expediente de la ANPD, **pase a producción (24 nov)**, registro cerrado, límites por IP · ✅ En producción (`b9c9c2a`)
+	- [[Sprint 23 - Checkout del abogado y orden de la casa (30 nov - 3 dic)]] — pantalla de compra del abogado de EE. UU., resumen del proyecto, develop cerrado, regla de avisos a Yan, bóveda subida · ✅ Checkout en develop · producción pendiente
 
 ## 🏗 Arquitectura Técnica
 
@@ -144,7 +151,8 @@ Referencia atemporal de **cómo funciona el sistema hoy**. Diagramas Mermaid, fl
 	- [[Flujo End-to-End — Auth]] · [[Flujo End-to-End — Streaming]]
 	- [[Modelo de Datos]] · [[Seguridad y Auth]]
 	- [[Decisiones de Arquitectura (ADRs)]]
-	- [[Estado de la Arquitectura — 16 sep 2026]] — **foto del sistema hoy**: qué está activo, qué sigue en mock, qué falta
+	- [[Estado del Proyecto — 3 dic 2026]] — **foto del proyecto hoy**: modelo, entornos, proveedores y qué falta
+	- [[Estado de la Arquitectura — 16 sep 2026]] — foto de septiembre (modelo de propinas, superado)
 	- [[Costos de Operación y Flujo de Dinero]] — tarifas de cada servicio y por dónde pasa el dinero
 
 ---

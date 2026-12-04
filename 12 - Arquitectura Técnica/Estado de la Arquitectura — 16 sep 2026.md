@@ -7,6 +7,9 @@ corte: develop @ e485e43
 
 # Estado de la Arquitectura — 16 sep 2026
 
+> [!warning] Foto vieja
+> Describe el modelo de propinas de septiembre. Ver [[Estado del Proyecto — 3 dic 2026]].
+
 > **Foto del sistema hoy**, contrastada contra el código en `develop` (commit `e485e43`, sin cambios locales). La cronología de cómo se llegó hasta acá está en [[00 - Índice de Progreso]]; acá está **qué existe y en qué estado**.
 >
 > 🎯 **Alcance del lanzamiento: solo la app web.** Las apps nativas siguen en el repo, pero no forman parte del lanzamiento ni bloquean nada.

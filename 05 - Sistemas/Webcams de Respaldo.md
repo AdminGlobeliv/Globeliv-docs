@@ -1,5 +1,8 @@
 # Webcams de Respaldo
 
+> [!warning] Retirado el 12 nov 2026
+> El inicio ya no usa webcams de terceros: muestra el mapa propio de Cusco con las transmisiones en vivo. Ver [[Estado del Proyecto — 3 dic 2026]].
+
 ## El problema que resuelve
 
 Al principio del proyecto **no habrá suficientes streamers en vivo** para llenar el feed. Si el usuario abre la app y ve pocas opciones, se va.

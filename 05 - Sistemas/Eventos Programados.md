@@ -1,5 +1,8 @@
 # Eventos Programados
 
+> [!warning] Fuera del lanzamiento desde el 30 oct 2026
+> La Agenda está apagada; el código se conserva. Ver [[Estado del Proyecto — 3 dic 2026]].
+
 A diferencia de los streams espontáneos, los **eventos programados** se anuncian con antelación y se asignan a un streamer específico.
 
 ## Qué tipo de eventos

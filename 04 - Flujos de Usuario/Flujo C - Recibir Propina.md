@@ -1,5 +1,8 @@
 # Flujo C — Streamer recibe propina
 
+> [!warning] Superado desde el 18 oct 2026
+> Las propinas se eliminaron con la spec v3.1. Ver [[Estado del Proyecto — 3 dic 2026]].
+
 ## Pasos
 
 1. El streamer **está transmitiendo**.

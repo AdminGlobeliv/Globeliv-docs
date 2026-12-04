@@ -1,5 +1,8 @@
 # Sistema de Propinas
 
+> [!warning] Apagado desde el 18 oct 2026
+> Las propinas son del modelo anterior; la spec v3.1 las eliminó. El código se conserva apagado. Ver [[Estado del Proyecto — 3 dic 2026]].
+
 Las propinas son la **forma principal de monetización** desde el día 1.
 
 ## Cómo funcionan

@@ -1,5 +1,8 @@
 # Sistema de Misiones
 
+> [!warning] Fuera del lanzamiento desde el 28 oct 2026
+> Las Misiones están apagadas (spec v3.2); el código y los datos se conservan. Ver [[Estado del Proyecto — 3 dic 2026]].
+
 Es la **funcionalidad única de GlobeLiv**. Ver [[El Diferenciador]].
 
 ## Idea central

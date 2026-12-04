@@ -1,5 +1,8 @@
 # Pay-per-view (Acceso pagado)
 
+> [!warning] Apagado
+> El PPV es del modelo anterior y no forma parte del lanzamiento. Ver [[Estado del Proyecto — 3 dic 2026]].
+
 Sistema **distinto a las propinas**. El streamer cobra **acceso al stream**, no contribuciones voluntarias.
 
 ## Cómo funciona

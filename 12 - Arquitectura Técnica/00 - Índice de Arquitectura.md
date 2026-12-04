@@ -56,7 +56,7 @@ Léelo en este orden:
 3. **[[Topología de Despliegue]]** — dónde corre cada cosa en producción.
 4. **[[Flujo End-to-End — Auth]]** — el primer flujo completo que vas a tocar.
 5. **[[Flujo End-to-End — Streaming]]** — el core del producto.
-6. **[[Estado de la Arquitectura — 16 sep 2026]]** — dónde está todo hoy, antes de tocar nada.
+6. **[[Estado del Proyecto — 3 dic 2026]]** — dónde está todo hoy, antes de tocar nada.
 
 Después, lee según necesidad:
 - ¿Trabajando en `apps/web`? → [[Flujo Frontend (Next.js)]]
@@ -89,7 +89,8 @@ Después, lee según necesidad:
 - [[Decisiones de Arquitectura (ADRs)]] — las "no se discuten"
 
 ### Estado y costos
-- [[Estado de la Arquitectura — 16 sep 2026]] — **foto del sistema hoy**: qué está activo, qué sigue en mock, qué falta cerrar
+- [[Estado del Proyecto — 3 dic 2026]] — **foto del proyecto hoy**: modelo, entornos, proveedores y qué falta
+- [[Estado de la Arquitectura — 16 sep 2026]] — foto de septiembre (modelo de propinas, superado)
 - [[Costos de Operación y Flujo de Dinero]] — qué cuesta operar cada pieza y por dónde pasa el dinero
 - [[Presupuesto de Operación]] — presupuesto mensual por escenario (nota de negocio)
 

@@ -1,5 +1,8 @@
 # Modelo Económico
 
+> [!warning] Superado desde el 18 oct 2026
+> La spec v3.1 eliminó las propinas y el reparto 90/10: GlobeLiv vende Artículos digitales a precio fijo y paga a cada streamer una tarifa mensual fija. Ver [[Estado del Proyecto — 3 dic 2026]].
+
 Cómo gana dinero GlobeLiv y cómo se reparte con los streamers.
 
 ## Las 3 fuentes de ingreso

@@ -1,5 +1,8 @@
 # Wallet y Retiros
 
+> [!warning] Superado desde el 18 oct 2026
+> Ya no hay saldo ni retiros del streamer: cobra una tarifa mensual fija por tramos que GlobeLiv paga en lote por Payoneer. Ver [[Estado del Proyecto — 3 dic 2026]].
+
 El **dinero que gana el streamer** se acumula en su wallet hasta que decide retirarlo.
 
 ## Cómo se acumula

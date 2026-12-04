@@ -1,5 +1,8 @@
 # Flujo B — Crear y completar una solicitud
 
+> [!warning] Fuera del lanzamiento desde el 28 oct 2026
+> Las Misiones están apagadas (spec v3.2). Ver [[Estado del Proyecto — 3 dic 2026]].
+
 Este es **el flujo más importante** del producto. Materializa [[El Diferenciador]].
 
 ## Pasos
